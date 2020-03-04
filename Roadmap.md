@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Phases
 
 `research` &rarr; `concept` &rarr; `development` &rarr; `test` &rarr; `review` &rarr; `done`
