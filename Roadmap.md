@@ -7,7 +7,7 @@
 Release | Timeframe
 --- | ---
 0.2.x | Q1-Q2 2020
-0.3 | Q3 2020
+0.3 | Q2-Q3 2020
 0.4 | Q4 2020
 0.5 | Q1 2021
 
@@ -21,7 +21,7 @@ Benchmarks | development  | 0.2.3 | high
 Branding / Website | development | 0.2.x | low 
 Datomic API completion | development | 0.2.x | medium
 Configuration | concept | 0.2.x | medium
-Remote API | concept  | 0.3 | high
+Remote API | concept  | 0.2.x | high
 Garbage Collection | development | 0.3 | medium
 Identity and Access Management | research | 0.3
 Logging | | 0.3
