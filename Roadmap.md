@@ -31,7 +31,7 @@ Monitoring | | 0.3
 Improved Index Data Representation |  | 0.3
 Sharding | research | 0.4
 Tutorials | | 0.4
-Branching | | 0.4
+Branching | research | 0.4
 ClojureScript Support | | 0.4
 Encryption | | 0.4
 Replication | | 0.5
