@@ -2,7 +2,7 @@
 
 ## Phases
 
-`research` &rarr; `design` &rarr; `development` &rarr; `test` &rarr; `review` &rarr; `done`
+`research` &rarr; `concept` &rarr; `development` &rarr; `test` &rarr; `review` &rarr; `done`
 
 ## Timeframes
 
@@ -22,8 +22,8 @@ Java-Bindings | review  |0.2.2| low
 Benchmarks | development  | 0.2.3 | high
 Branding / Website | development | 0.2.x | low 
 Datomic API completion | development | 0.2.x | medium
-Configuration | design | 0.2.x | medium
-Remote API | design  | 0.3 | high
+Configuration | concept | 0.2.x | medium
+Remote API | concept  | 0.3 | high
 Garbage Collection | development | 0.3 | medium
 Identity and Access Management | research | 0.3
 Logging | | 0.3
